@@ -1,6 +1,6 @@
 # Olá, sou Leonardo Arouca 👋
 
-Estudante de Ciência da Computação em transição para **cibersegurança**, com base em redes, Linux e Python.
+Estudante de Ciência da Computação em transição para **cibersegurança** e **automação com IA**, com base em redes, Linux e Python.
 
 ---
 
